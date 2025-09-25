@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Web Site</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <!-- css file -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+<body>
+<!-- start cart  -->
+    <div class="cart">
+      <div class="top_cart">
+        <h3>Cart Items : <span class="Count_item_cart"></span></h3>
+        <span class="close_cart" onclick="openCloseCart()"
+          ><i class="fa-regular fa-circle-xmark"></i
+        ></span>
+      </div>
+
+
+
+      <div class="items_in_cart" id="cart_items">
+      </div>
+
+        
+        <div class="bottom_cart">
+            <div class="total">
+                <p class="subtotal">subtotal</p>
+                <p class="price_cart_toral">$0</p>
+            </div>
+
+            <div class="button_cart">
+                <a href="./checkout.html" class="btn_cart btn">Checkout</a>
+                <span class="btn_cart trans_bg btn" onclick="openCloseCart()">Shop More</span>
+            </div>
+        </div>
+      </div>
+    </div>
+    <!-- end cart -->
+
+
+    <!-- start header -->
+    <header>
+      <div class="top-header">
+        <div class="container">
+          <a href="#" class="logo"
+            ><img src="./assets/images/img/product/logo1.jpg" alt="logo"
+          /> <h2>OneStopShop</h2></a>
+          <form action="#" class="search-box">
+            <select name="category" id="category" class="select_box">
+              <option value="All Categories">All Categories</option>
+              <option value="Electrical & Digital">Electrical & Digital</option>
+              <option value="Phone & tablet">Mobiles</option>
+              <option value="Fashion & Clothing">Fashion & Clothing</option>
+              <option value="Jewelry & Watches">Jewelry & Watches</option>
+              <option value="Toys & Hobbies">Toys & Hobbies</option>
+            </select>
+            <input
+              type="text"
+              name="search"
+              id="search"
+              placeholder="search for products"
+              required
+            />
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+          </form>
+          <div class="header-icon">
+            <div class="icon" onclick="openCloseCart()">
+              <i class="fa-solid fa-cart-shopping"><span class="count count-item-header">0</span></i>
+            </div>
+            <span id="theme-icon" class="theme-toggle" onclick="toggleDarkMode()"><i class="fa-solid fa-sun" ></i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-header">
+        <div class="container">
+          <nav class="nav">
+            <span id="openMeanu" onclick="closeheader()"><i class="fa-solid fa-bars"></i></span>
+            <div class="category-nav">
+              <div class="category-btn" onclick="openCategoryList()">
+                <p>Browse Category</p>
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+              
+                
+              <div class="category_nav_list">
+                <a href="#Hot_Deals">Hot Deals</a>
+                <a href="#Electronics_Digit">Electronics & Digit</a>
+                <a href="#Mobiles">Mobiles</a>
+                <a href="#Fashion_Clothing">Fashion & Clothing</a>
+                <a href="#Jewelry_Watches">Jewelry & Watches</a>
+                <a href="#ToysHobbies">Toys & Hobbies</a>
+              </div>
+            </div>
+
+            <ul class="nav-links active">
+  <span id="header_close_icon" onclick="closeheader()"><i class="fa-regular fa-circle-xmark"></i></span>
+  <li class="active"><a href="index.html">Home</a></li>
+  <li><a href="./index.html#about">About</a></li>
+  <li><a href="./index.html#blog">Blog</a></li>
+  <li><a href="./index.html#contact">Contact</a></li>
+</ul>
+          </nav>
+           <div class="icon_user">
+              <a href="./login.html" class="icon_login"><i class="fa-solid fa-right-to-bracket"></i></a>
+              <a href="./signn.html" class="icon_login"><i class="fa-solid fa-user-plus"></i></a>
+          </div>
+
+          <div class="login_sighnup btns">
+            <a href="./login.html" class="btn"
+              target="_blank">Login<i class="fa-solid fa-right-to-bracket"></i
+            ></a>
+            <a href="signn.html" class="btn"
+              target="_blank">Sign Up<i class="fa-solid fa-user-plus"></i
+            ></a>
+          </div>
+
+        </div>
+      </div>
+    </header>
+    <!-- end header -->
+
+    <!-- start swiper -->
+    <div class="slider">
+      <div class="container">
+        <!-- swiper js -->
+        <div class="slide-swp mySwiper">
+          <div class="swiper-wrapper">
+            
+            <div class="swiper-slide">
+              <a href="#"
+                ><img src="./assets/images/img/product/bg_background.jpg" alt=""
+              /></a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#"
+                ><img src="./assets/images/img/product/bg_background2.jpg" alt=""
+              /></a>
+            </div>
+
+            <div class="swiper-slide">
+              <a href="#"
+                ><img src="./assets/images/img/product/swiper image.jpg" alt=""
+              /></a>
+            </div>
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+        <!-- <div class="banner_2">
+          <a href="#"
+            ><img src="Ecommerce Website/img/banner_home3.png" alt=""
+          /></a>
+        </div> -->
+      </div>
+    </div>
+    <!-- end swiper -->
+    <!-- start part example  -->
+    <div class="banners4">
+      <div class="container">
+        <div class="box">
+          <a href="" class="link-btn"
+            ><img src="assets/images/img/product/URBAN.jpg" alt="banners sale"
+          /></a>
+          <div class="text">
+            <h5>Break Disc</h5>
+            <h5>Deal on this</h5>
+            <div class="sale">
+              <p>
+                UP <br />
+                To
+              </p>
+              <span>70%</span>
+            </div>
+            <h6>Shop Now</h6>
+          </div>
+        </div>
+
+        <div class="box">
+          <a href="" class="link-btn"
+            ><img src="assets/images/img/product/baby_toy1.jpg" alt="banners sale"
+          /></a>
+          <div class="text">
+            <h5>Break Disc</h5>
+            <h5>Deal on this</h5>
+            <div class="sale">
+              <p>
+                UP <br />
+                To
+              </p>
+              <span>70%</span>
+            </div>
+            <h6>Shop Now</h6>
+          </div>
+        </div>
+
+        <div class="box">
+          <a href="" class="link-btn"
+            ><img src="assets/images/img/product/men_bag.jpg" alt="banners sale"
+          /></a>
+          <div class="text">
+            <h5>Break Disc</h5>
+            <h5>Deal on this</h5>
+            <div class="sale">
+              <p>
+                UP <br />
+                To
+              </p>
+              <span>70%</span>
+            </div>
+            <h6>Shop Now</h6>
+          </div>
+        </div>
+
+        <div class="box">
+          <a href="#" class="link-btn"
+            ><img src="assets/images/img/product/women_formal (1).jpg" alt="banners sale"
+          /></a>
+          <div class="text">
+            <h5>Break Disc</h5>
+            <h5>Deal on this</h5>
+            <div class="sale">
+              <p>UP<br />To</p>
+              <span>70%</span>
+            </div>
+            <h6>Shop Now</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end part example  -->
+
+    <!-- slider products -->
+    <div class="slider_products slide">
+      <div class="container">
+        <div class="slide_product mySwiper">
+          <div class="top_slide" id="Hot_Deals">
+            <h2><i class="fa-solid fa-tags"></i> Hot Deals</h2>
+          </div>
+
+          <div class="products swiper-wrapper" id="swiper_items_sale"></div>
+
+          <div class="swiper-button-next btn_Swip"></div>
+          <div class="swiper-button-prev btn_Swip"></div>
+        </div>
+      </div>
+    </div>
+    <!-- end slide product -->
+    <div class="banners">
+      <div class="container">
+        <div class="banners_boxs banner2_img">
+          <a href="#" class="box"
+            ><img src="assets/images/img/product/bineer sale .jpg" alt="banner sale"
+          /></a>
+          <a href="#" class="box"
+            ><img src="assets/images/img/product/banner sale.jpg" alt="banner sale"
+          /></a>
+        </div>
+      </div>
+    </div>
+    <!-- end banners -->
+
+    <!-- slider products -->
+    <div class="slider_products slide">
+      <div class="container">
+        <div class="slide_product mySwiper">
+          <div class="top_slide" id="Electronics_Digit">
+            <h2><i class="fa-solid fa-tags"></i> Electronics & Digital</h2>
+          </div>
+
+          <div class="products swiper-wrapper" id="Electronics"></div>
+
+          <div class="swiper-button-next btn_Swip"></div>
+          <div class="swiper-button-prev btn_Swip"></div>
+        </div>
+      </div>
+    </div>
+    <!-- end slide product -->
+
+    <!-- slider products-->
+    <div class="slider_products slide">
+      <div class="container">
+        <div class="slide_product mySwiper">
+          <div class="top_slide" id="#Mobiles">
+            <h2><i class="fa-solid fa-tags"></i> Mobiles</h2>
+          </div>
+
+          <div class="products swiper-wrapper" id="mobiles"></div>
+
+          <div class="swiper-button-next btn_Swip"></div>
+          <div class="swiper-button-prev btn_Swip"></div>
+        </div>
+      </div>
+    </div>
+    <!-- end slide product -->
+
+
+    <!-- slider products -->
+    <div class="slider_products slide">
+      <div class="container">
+        <div class="slide_product mySwiper">
+          <div class="top_slide" id="Fashion_Clothing">
+            <h2><i class="fa-solid fa-tags"></i> Fashion & Clothing</h2>
+          </div>
+
+          <div class="products swiper-wrapper" id="fashion"></div>
+
+          <div class="swiper-button-next btn_Swip"></div>
+          <div class="swiper-button-prev btn_Swip"></div>
+        </div>
+      </div>
+    </div>
+    <!-- end slide product -->
+
+
+        <!-- slider products -->
+    <div class="slider_products slide">
+      <div class="container">
+        <div class="slide_product mySwiper">
+          <div class="top_slide" id="Jewelry_Accesories">
+            <h2><i class="fa-solid fa-tags"></i> Jewelry & Accesories</h2>
+          </div>
+
+          <div class="products swiper-wrapper" id="Jewelry_Watches"></div>
+
+          <div class="swiper-button-next btn_Swip"></div>
+          <div class="swiper-button-prev btn_Swip"></div>
+        </div>
+      </div>
+    </div>
+    <!-- end slide product -->
+
+       <!-- slider products -->
+    <div class="slider_products slide">
+      <div class="container">
+        <div class="slide_product mySwiper">
+          <div class="top_slide" id="ToysHobbies">
+            <h2><i class="fa-solid fa-tags"></i> Toys & Hobbies</h2>
+          </div>
+
+          <div class="products swiper-wrapper" id="Toys_Hobbies"></div>
+
+          <div class="swiper-button-next btn_Swip"></div>
+          <div class="swiper-button-prev btn_Swip"></div>
+        </div>
+      </div>
+    </div>
+    <!-- end slide product -->
+
+    <!-- banners -->
+    <div class="banners">
+      <div class="container">
+        <div class="banners_boxs banner3_img">
+          <a href="#" class="box"
+            ><img src="assets/images/img/product/cloth sale.jpg" alt="banner sale"
+          /></a>
+          <a href="#" class="box"
+            ><img src="assets/images/img/product/baby sale.jpg" alt="banner sale"
+          /></a>
+          <a href="#" class="box"
+            ><img src="assets/images/img/product/banner_box3.jpg" alt="banner sale"
+          /></a>
+        </div>
+      </div>
+    </div>
+    <!-- end banners -->
+<!-- about section -->
+ <section id="about" class="page-section">
+        <div class="container">
+            <h2>About Us</h2>
+            <div class="content-wrapper">
+                <p>Welcome to OneStopShop, your premier online shopping destination. We are committed to offering the best quality products at competitive prices, ensuring complete customer satisfaction. Our mission is to provide an easy and enjoyable shopping experience that meets all your needs.</p>
+                <div class="about-features">
+                    <div><i class="fa-solid fa-truck"></i> Fast & Reliable Shipping</div>
+                    <div><i class="fa-solid fa-shield-alt"></i> Quality & Security Guarantee</div>
+                    <div><i class="fa-solid fa-headset"></i> 24/7 Customer Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- end about -->
+<!-- blog section -->
+    <section id="blog" class="page-section bg-light">
+        <div class="container">
+            <h2>Our Blog</h2>
+            <div class="blog-grid">
+                <div class="blog-post">
+                    <h3>Latest Fashion Trends for Summer 2025</h3>
+                    <p>Discover the newest clothing and accessory designs dominating the fashion scene this summer.</p>
+                    <a href="#" class="btn-read-more">Read More</a>
+                </div>
+                <div class="blog-post">
+                    <h3>How to Choose the Right Smartphone for You</h3>
+                    <p>Helpful tips and guides to assist you in making the perfect purchase decision for your next phone.</p>
+                    <a href="#" class="btn-read-more">Read More</a>
+                </div>
+                <div class="blog-post hidden-mobile">
+                    <h3>The Importance of Winter Skincare Routine</h3>
+                    <p>Learn about the best products and routines to keep your skin healthy and moisturized during winter.</p>
+                    <a href="#" class="btn-read-more">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- end blog section -->
+<!-- contact section -->
+    <section id="contact" class="page-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fa-solid fa-map-marker-alt"></i> Address: Dametta port-said street</p>
+                    <p><i class="fa-solid fa-phone"></i> Phone: +966 50 123 4567</p>
+                    <p><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:info@onestopshop.com">info@onestopshop.com</a></p>
+                    <p><i class="fa-solid fa-clock"></i> Business Hours: Sunday - Thursday, 9:00 AM - 5:00 PM</p>
+                </div>
+                <form class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <input type="text" placeholder="Your Full Name" required>
+                    <input type="email" placeholder="Your Email Address" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+<!-- end contact section -->
+    <!-- start footer -->
+    <footer>
+      <div class="container">
+        <div class="big_row">
+          <img
+            class="logo_footer"
+            src="./assets/images/img/product/logo1.jpg"
+            alt=""
+          />
+          <h2>OneStopShop</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, qui!
+          </p>
+
+          <div class="icons_footer">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="row">
+          <h4>Find It Fast</h4>
+
+          <div class="links">
+            <a href="#Hot_Deals"
+              ><i class="fa-solid fa-caret-right"></i> Hot Deals
+            </a>
+            <a href="#Electronics_Digit"
+              ><i class="fa-solid fa-caret-right"></i> Electronics & Digit</a
+            >
+            <a href="#Mobiles"><i class="fa-solid fa-caret-right"></i> Mobiles</a>
+            <a href="#Fashion_Clothing"><i class="fa-solid fa-caret-right"></i> Fashion & Clothing</a>
+            <a href="#Jewelry_Watches"
+              ><i class="fa-solid fa-caret-right"></i> Jewelry & Watches</a
+            >
+            <a href="#ToysHobbies"><i class="fa-solid fa-caret-right"></i> Toys & Hobbies</a>
+
+          </div>
+        </div>
+
+        <div class="row">
+          <h4>Quick Links</h4>
+
+          <div class="links">
+            <a href="#"
+              ><i class="fa-solid fa-caret-right"></i> Your Account
+            </a>
+            <a href="#"
+              ><i class="fa-solid fa-caret-right"></i> Returns & Exchanges</a
+            >
+            <a href="#"
+              ><i class="fa-solid fa-caret-right"></i> Shipping & Delivery</a
+            >
+            <a href="#"
+              ><i class="fa-solid fa-caret-right"></i> Estimated Delivery
+              Time</a
+            >
+            <a href="#"
+              ><i class="fa-solid fa-caret-right"></i> Purchase Hisotry</a
+            >
+          </div>
+        </div>
+
+        <div class="row">
+          <h4>Service us</h4>
+
+          <div class="links">
+            <a href="#"
+              ><i class="fa-solid fa-caret-right"></i> Support Center</a
+            >
+            <a href="#"
+              ><i class="fa-solid fa-caret-right"></i> Term & Conditions</a
+            >
+            <a href="#"
+              ><i class="fa-solid fa-caret-right"></i> Privacy Policy</a
+            >
+            <a href="#"><i class="fa-solid fa-caret-right"></i> Help</a>
+            <a href="#"><i class="fa-solid fa-caret-right"></i> FAQS</a>
+          </div>
+        </div>
+      </div>
+<hr>
+      <div class="bottom_footer">
+        <div class="container">
+          <p>&copy; nada_eraky2025. All Rights Reserved.</p>
+
+          <div class="payment_img">
+            <img src="assets/images/img/payment_method.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end footer -->
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <script src="js/swiper.js"></script>
+        <script src="js/item_home.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="js/main.js"></script>
+  </body>
+</html>
